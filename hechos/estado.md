@@ -186,3 +186,11 @@ El control del 24-nov recibió una precisión adicional sobre la procedencia del
 - Se respetó el límite de escritura: orquestador-central permanece en solo lectura; no se modificaron repositorios especializados, permisos ni secretos. Corrección de autoridad detectada: motor-u6-storage conserva el slug histórico, pero su nombre operativo vigente es Motor U7; docs/CONTRATOS_OPERATIVOS_V7.md es el contrato único en alterno/cameo-pesos y CONTRATO_OPERATIVO_RAMA_VIGENTE.md está archivado.
 - Fuente: GitHub, lectura de contratos y commits de ChatGPT-migracion, sesión del 2026-12-03.
 - Se creó y releyó el handoff bandeja/2026-12-03_INTEGRACION_SESION_GPT6_A_SIGUIENTE_MODELO.md en ChatGPT-migracion/main (commit 37cc1076991772646573441d37833f37a69cde35). Permanece PENDIENTE hasta que otra sesión registre acuse; no se atribuye recepción.
+
+
+## Acuse de recuperación GPT-6 — 2026-12-03 21:11 CDMX
+
+- La sesión GPT-6 en ChatGPT Android leyó directamente desde GitHub el handoff `ChatGPT-migracion/main/bandeja/2026-12-03_INTEGRACION_SESION_GPT6_A_SIGUIENTE_MODELO.md`, la ficha `reportes/2026-12-03_INTEGRACION_SESION_CHATGPT.md` y este estado durable.
+- El handoff se actualizó en ChatGPT-migracion/main con acuse observable: commit `c70423fc895733144be54b528da2c3d36780d348`.
+- Resultado: recuperación documental de esta sesión confirmada. No equivale a prueba con una tercera sesión ni a revalidación de automatizaciones, MCP, Dot o conectores externos; esos puntos siguen pendientes.
+- No se ejecutaron workflows, runners, publicaciones ni corridas de proyectos durante esta recuperación.
