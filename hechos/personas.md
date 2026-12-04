@@ -15,3 +15,5 @@ Roles, sin datos personales. Nada de correos, claves ni cuentas aquí.
   paquetes en la cola de CAPCOT.
 - **Copilot**: modelo nativo de GitHub con el encargo del repo
   CAPCOT.
+
+- **Preferencias operativas y de interacción de Marco:** no usar la memoria conversacional como evidencia de estado; consultar fuentes vigentes y ejecutar lo que esté claro y autorizado antes de reportar. No esperar una segunda orden para verificaciones que el asistente puede realizar. Sus groserías mexicanas pueden ser coloquiales o situacionales y no implican agresión automáticamente; interpretar por contexto. Distinguir mención/análisis de una petición de generación. Puede usar roleplay y códigos de complicidad como anclaje conversacional, sin que eso implique que busque siempre contenido sexual.
