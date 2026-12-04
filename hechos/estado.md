@@ -179,9 +179,9 @@ El control del 24-nov recibió una precisión adicional sobre la procedencia del
 
 ## Integración de sesión ChatGPT — 2026-12-03
 
-- Se verificó en esta sesión el acceso de lectura a ChatGPT-migracion/main y memoria-compartida/main, además de la lectura de los contratos de orquestador-central/main.
+- Se verificó en esta sesión el acceso de lectura a ChatGPT-migracion/main y memoria-compartida/main, además de la lectura de los contratos de orquestador-central/main. También se comprobó lectura en motor-u6-storage/alterno/cameo-pesos (AGENTS.md, FEEDME_ACTUALIZADO.md y docs/CONTRATOS_OPERATIVOS_V7.md) y capcot-capsulas-imaginantes/feature/capcot-video-discovery-continuity (AGENTS.md y README.md).
 - Se verificó escritura GitHub creando y actualizando la ficha reportes/2026-12-03_INTEGRACION_SESION_CHATGPT.md en ChatGPT-migracion/main. Commit de creación: 25b323a3e0376f27c773b81c5decdd732ad13403; commit de actualización con evidencia de escritura: 05d4c86be75904f94dc72dfcb58ac68e96a7e251.
 - La ficha declara GPT-6 en aplicación Android; web disponible; Python/contenedor disponibles pero no probados en esta tarea; GitHub Actions, MCP vivo de proyectos, Dot y conectores externos no revalidados.
 - No se ejecutaron workflows, runners U6/CAPCOT, publicaciones ni automatizaciones. No se ha probado handoff entre dos modelos ni lectura desde otra sesión; migración no declarada completa.
-- Se respetó el límite de escritura: orquestador-central permanece en solo lectura; no se modificaron repositorios especializados, permisos ni secretos.
+- Se respetó el límite de escritura: orquestador-central permanece en solo lectura; no se modificaron repositorios especializados, permisos ni secretos. Corrección de autoridad detectada: motor-u6-storage conserva el slug histórico, pero su nombre operativo vigente es Motor U7; docs/CONTRATOS_OPERATIVOS_V7.md es el contrato único en alterno/cameo-pesos y CONTRATO_OPERATIVO_RAMA_VIGENTE.md está archivado.
 - Fuente: GitHub, lectura de contratos y commits de ChatGPT-migracion, sesión del 2026-12-03.
