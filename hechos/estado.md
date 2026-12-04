@@ -175,3 +175,13 @@ El control del 24-nov recibió una precisión adicional sobre la procedencia del
 - El workflow exploratorio se corrigió para seleccionar el archivo JSON cambiado en el push, regenerar y persistir manifiestos, y adjuntar el ledger CEB. Se añadió replay técnico V4 para comprobar la corrección.
 - Estado de cierre: código y configuración releídos desde la rama operativa; la nueva ejecución de Actions y el estado CEB posterior todavía no están verificados. No contar el replay como caso ciego ni como calibración.
 - Fuentes: rama `alterno/cameo-pesos` de `motor-u6-storage`; commits `1969b4e873b3d9cf2ccbca0404184a8edb794f2a`, `552291bf9def84fa7e42ee318a32ed78f433aab0`, `f0309fcefae1a9c0641b500c4d97b7a59e416ffa`; 2026-11-26.
+
+
+## Integración de sesión ChatGPT — 2026-12-03
+
+- Se verificó en esta sesión el acceso de lectura a ChatGPT-migracion/main y memoria-compartida/main, además de la lectura de los contratos de orquestador-central/main.
+- Se verificó escritura GitHub creando y actualizando la ficha reportes/2026-12-03_INTEGRACION_SESION_CHATGPT.md en ChatGPT-migracion/main. Commit de creación: 25b323a3e0376f27c773b81c5decdd732ad13403; commit de actualización con evidencia de escritura: 05d4c86be75904f94dc72dfcb58ac68e96a7e251.
+- La ficha declara GPT-6 en aplicación Android; web disponible; Python/contenedor disponibles pero no probados en esta tarea; GitHub Actions, MCP vivo de proyectos, Dot y conectores externos no revalidados.
+- No se ejecutaron workflows, runners U6/CAPCOT, publicaciones ni automatizaciones. No se ha probado handoff entre dos modelos ni lectura desde otra sesión; migración no declarada completa.
+- Se respetó el límite de escritura: orquestador-central permanece en solo lectura; no se modificaron repositorios especializados, permisos ni secretos.
+- Fuente: GitHub, lectura de contratos y commits de ChatGPT-migracion, sesión del 2026-12-03.
