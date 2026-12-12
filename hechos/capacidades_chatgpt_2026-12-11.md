@@ -23,3 +23,13 @@ CONFIRMADO para las capacidades observadas en esta sesión; LIMITADO o NO_PROBAD
 - El README documenta que Groq gratuito falló para el loop de DeepSeek Harness por límite de 8.000 TPM y error 429 en el segundo llamado; no se había verificado una sesión larga de agente.
 - La alternativa Ollama local requería aproximadamente 10 GB de RAM en uso y la VM documentada tenía 7.7 GB. La opción Oracle Always Free se describe en el README, pero no está conectada/verificada en esta sesión.
 - Conclusión: el repositorio contiene una arquitectura de agente de bajo costo, pero el corte leído no prueba un reemplazo autónomo funcional de Grok Bot. Revalidar estado actual antes de asignarle producción.
+
+
+## Actualización de acceso GitHub — 2026-12-11
+- Nueva lectura de `get_repo`: CAPCOT, Motor U6 y ChatGPT-migracion figuran públicos y reportan `admin/maintain/push/pull=true`. Motor U6 aparecía privado en una lectura anterior de esta misma sesión; registrar el cambio, no asumir por qué ocurrió.
+- GitHub App instalada para la cuenta con `repository_selection=all`; eventos visibles no incluyen Actions/workflow.
+- Lectura REST de workflow metadata confirmó estado `active` para CAPCOT trabajador-cola, orquestador y callback-aviso; Motor U6 chatgpt-startup-contract; agente-cero-costo github-native-agent-bus.
+- Consulta de runs del HEAD actual de CAPCOT para push: semgrep run 446 = failure; gitleaks run 492 = success. No hubo runs asociados al HEAD/evento push consultado para Motor U6 y agente-cero-costo.
+- Se confirma acceso GitHub de lectura/escritura a repositorios y lectura de workflows/runs. No se confirma Actions:write, `workflow_dispatch` manual ni permiso para crear/actualizar `.github/workflows/`; no se hizo escritura de prueba ni se disparó ningún workflow.
+- Los comentarios en YAML que atribuyen falta de permiso Workflows a la app de Muse son documentación histórica y no verifican los permisos actuales de esta conexión ChatGPT.
+- Inventario detallado actualizado: `marcojpad-hash/ChatGPT-migracion/reportes/2026-12-11_INVENTARIO_CAPACIDADES_CHATGPT_SESION.md`, actualización en commit `fa4221cf99795d45f1e23d84a0a02af0ff8ccbcd`.
