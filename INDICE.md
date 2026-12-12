@@ -11,3 +11,4 @@ Lee esto primero. Una línea por tema. Lee solo los archivos que tu tarea necesi
 - `hechos/tokens.md` — el estado de los tokens y los límites.
 - `hechos/estado.md` — el estado vigente: qué está pendiente.
 - `hechos/personas.md` — quién es quién (roles, sin datos personales).
+- `hechos/capacidades_chatgpt_2026-12-11.md` — inventario verificado de herramientas, permisos y límites de esta sesión de ChatGPT.
