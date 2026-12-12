@@ -16,3 +16,10 @@ ChatGPT puede cubrir coordinación, investigación, documentación, análisis, e
 
 ## Estado
 CONFIRMADO para las capacidades observadas en esta sesión; LIMITADO o NO_PROBADO para las integraciones y procesos señalados. No inferir disponibilidad en otras sesiones, modelos o cuentas.
+
+
+## Stack agente-cero-costo — corte documental
+- El README de `agente-cero-costo/main` y `conector/ESTADO.md` v7 (2026-11-08) fueron leídos el 2026-12-11.
+- El README documenta que Groq gratuito falló para el loop de DeepSeek Harness por límite de 8.000 TPM y error 429 en el segundo llamado; no se había verificado una sesión larga de agente.
+- La alternativa Ollama local requería aproximadamente 10 GB de RAM en uso y la VM documentada tenía 7.7 GB. La opción Oracle Always Free se describe en el README, pero no está conectada/verificada en esta sesión.
+- Conclusión: el repositorio contiene una arquitectura de agente de bajo costo, pero el corte leído no prueba un reemplazo autónomo funcional de Grok Bot. Revalidar estado actual antes de asignarle producción.
